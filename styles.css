@@ -1,0 +1,350 @@
+/* Place your CSS styles in this file */
+
+h1 {
+    text-align: center;
+    font-family: "Source Sans Pro", sans-serif;
+    font-weight: normal;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+nav {
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+.logo {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px
+    transition: 0.3s;
+}
+nav-links a:hover {
+    color: #ff3b30
+}
+.hero {
+    background-image: url("Gym_home_page_pic.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+
+    color: white;
+    text-shadow:
+    -2px -2px 0 black,
+    2px -2px 0 black,
+    -2px 2px 0 black,
+    2px 2px 0 black;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+.hero p {
+    font-size: 29px;
+}
+.join-btn {
+    background-color: #ff3b30;
+    color: white;
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+.join-btn:hover {
+    background-color: white;
+    color: #ff3b30;
+}
+.about {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 80px 40px;
+}
+.about h2 {
+    font-size: 42px;
+    margin-bottom: 50px;
+}
+.about-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.card {
+    background: #222;
+    width:280px;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+.card:hover {
+    transform: translateY(-10px);
+}
+.card i {
+    font-size: 50px;
+    color: #ff3b30;
+    margin-bottom: 15px;
+}
+.card h3 {
+    color: white;
+    margin: 20px 0 10px;
+}
+.card p {
+    color: #ccc;
+}
+.membership {
+    padding: 80px 40px;
+    text-align: center;
+    background: #f5f5f5;
+}
+.plans {
+    display:flex;
+    justify-content: center;
+    gap: 30px;
+    felx-wrap: wrap;
+}
+.plan {
+    width: 250px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+.plan h3 {
+    color: #ff3b30;
+}
+.plan button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #ff3b30;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.classes {
+    background: #f4f4f4;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.classes h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.class-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.class-box {
+    background: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.class-box h3 {
+    color: #ff3b30;
+    margin-bottom: 15px;
+}
+
+.class-box p {
+    color: #555;
+}
+.trainers {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 80px 40px
+}
+.trainers h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+.trainers-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.trainer-card {
+    background: #222;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    transistion: 0.3s;
+}
+.trainer-card:hover {
+    transform: translateY(-10px);
+}
+.trainer-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin0bottom: 15px;
+}
+.trainer-card h3 {
+    color: #ff3b30;
+    margin-bottom: 10px;
+}
+.trainer-card p {
+    color: #ccc;
+}
+.gallery {
+    text-align: center;
+    padding: 60px 20px;
+    display: block;
+}
+.gallery h2 {
+    margin-bottom: 30px;
+}
+.gallery-images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.gallery-images img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.contact {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f4f4f4;
+}
+.contact form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contect input,
+.contect select,
+.contect textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.contact button {
+    padding: 12px;
+    background: #ff3b30;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor:pointer;
+}
+.contact button:hover {
+    background: #d62c22
+}
+
+.schedule {
+    text-align: center;
+    padding: 60px 20px;
+}
+table {
+    width: 70%;
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+th {
+    background: #ff3b30;
+    color: white;
+}
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align:center;
+}
+tr:nth-child(even) {
+    background: #f8f8f8;
+}
+.video {
+    text-align: center;
+    padding: 60px 20x;
+}
+.video video {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 10p;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.gallery {
+    padding: 40px;
+}
+.gallery img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.contact {
+    padding: 80px 40px;
+    text-align: center;
+}
+.contact form {
+    max-width: 600px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contact input,
+.contact select,
+.contact textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.contact textarea {
+    height: 120px;
+    resize: none;
+}
+.contact button {
+    backround: #ff3b30;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    dont-size: 16px;
+}
+.contact button:hover {
+    backround:#e03229;
+}
